@@ -3,3 +3,9 @@ __pycache__/
 .env
 .venv/
 venv/
+# React generated files
+frontend/node_modules/
+frontend/dist/
+
+# Temporary diagnostic scripts
+_tmp_*.py
